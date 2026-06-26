@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A big bold elegant white heart positioned in the center, strictly within the 66dp safe zone (21dp margin from sides) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,82 C51,79.5 28,57.5 28,41.5 C28,31 36,24 45.5,24 C51,24 53.5,26.5 54,27.5 C54.5,26.5 57,24 62.5,24 C72,24 80,31 80,41.5 C80,57.5 57,79.5 54,82 Z" />
+    <!-- A smaller passionate pink heart in the center -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M54,76 C52,74.2 33,55.5 33,41.5 C33,34.5 38.5,29 45.5,29 C49.5,29 51.5,31.5 53,33 L54,34 L55,33 C56.5,31.5 58.5,29 62.5,29 C69.5,29 75,34.5 75,41.5 C75,55.5 56,74.2 54,76 Z" />
+</vector>

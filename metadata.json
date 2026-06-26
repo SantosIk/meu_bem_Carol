@@ -1,0 +1,6 @@
+{
+  "name": "meu bem❣️",
+  "description": "O aplicativo do nosso amor, com nossa playlist, fotos e relógio de Porto. ❣️",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
